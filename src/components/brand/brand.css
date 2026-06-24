@@ -1,0 +1,24 @@
+.gpt5__brand {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.gpt5__brand div {
+  flex: 1;
+  max-width: 150px;
+  min-width: 120px;
+}
+
+.gpt5__brand div img {
+  height: 25px;
+  filter: brightness(0) invert(1);
+  opacity: 0.6;
+  transition: opacity 0.2s;
+}
+
+.gpt5__brand div img:hover {
+  opacity: 1;
+}
