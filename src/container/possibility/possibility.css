@@ -1,0 +1,45 @@
+.gpt5__possibility {
+  display: flex;
+  align-items: flex-end;
+  font-family: var(--font-family);
+  margin: 0 2.5rem;
+}
+
+.gpt5__possibility-image { flex: 1; }
+
+.gpt5__possibility-image img { width: 100%; }
+
+.gpt5__possibility-content {
+  flex: 1.2;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.gpt5__possibility-content h2 {
+  font-size: 34px;
+  line-height: 45px;
+  font-weight: 800;
+}
+
+.gpt5__possibility-content p,
+.gpt5__possibility-content span {
+  font-size: 16px;
+  line-height: 30px;
+}
+
+.gpt5__possibility-content span { font-weight: 500; }
+.gpt5__possibility-content p    { font-weight: 400; color: var(--color-text); }
+.gpt5__possibility-content span:first-child { color: #71E5FF; }
+.gpt5__possibility-content span:last-child  { color: var(--color-subtext); }
+
+@media screen and (max-width: 1000px) {
+  .gpt5__possibility {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3rem;
+    margin: 0;
+  }
+  .gpt5__possibility-content { margin-bottom: 0; }
+}
