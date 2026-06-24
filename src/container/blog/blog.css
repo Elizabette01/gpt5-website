@@ -1,0 +1,45 @@
+.gpt5__blog {
+  display: flex;
+  flex-direction: column;
+  gap: 5rem;
+  font-family: var(--font-family);
+}
+
+.gpt5__blog-header h2 {
+  font-size: 62px;
+  font-weight: 800;
+  line-height: 75px;
+  letter-spacing: -0.04em;
+}
+
+.gpt5__blog-content {
+  display: grid;
+  grid-template: 370px 370px / 1.25fr 1fr 1fr;
+  gap: 2rem;
+}
+
+.gpt5__blog-content .gpt5__articles:first-child {
+  grid-row: 1 / 3;
+  height: 100%;
+}
+
+.gpt5__blog-content .gpt5__articles:first-child h3 { font-size: 24px; }
+
+@media screen and (max-width: 1000px) {
+  .gpt5__blog-content {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: unset;
+  }
+}
+
+@media screen and (max-width: 500px) {
+  .gpt5__blog-header h2 {
+    font-size: 28px;
+    line-height: 40px;
+  }
+  .gpt5__blog-content {
+    grid-template-columns: 1fr;
+    grid-template-rows: unset;
+  }
+  .gpt5__blog-content .gpt5__articles:first-child { grid-row: unset; }
+}
